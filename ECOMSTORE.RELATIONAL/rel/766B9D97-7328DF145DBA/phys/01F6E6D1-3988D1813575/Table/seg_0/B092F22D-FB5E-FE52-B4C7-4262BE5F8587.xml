@@ -1,0 +1,53 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<TableProxyOraclev20c class="oracle.dbtools.crest.model.design.storage.oracle.v20c.TableProxyOraclev20c" name="DIRECCION_ENVIO" directorySegmentName="seg_0" id="B092F22D-FB5E-FE52-B4C7-4262BE5F8587">
+<createdBy>ACER</createdBy>
+<createdTime>2025-10-18 05:26:52 UTC</createdTime>
+<ownerDesignName>ECOMSTORE.RELATIONAL</ownerDesignName>
+<logging>YES</logging>
+<partitionedRowMovement>DISABLE</partitionedRowMovement>
+<temporaryChanged>false</temporaryChanged>
+<accessDriverType>oracle_loader</accessDriverType>
+<rejectLimit></rejectLimit>
+<columnProxies itemClass="oracle.dbtools.crest.model.design.storage.oracle.v12c.ColumnProxyOraclev12c">
+<ColumnProxy name="DIRECCION_DETALLE" id="1E91B7B5-A851-B090-91EE-4910A819A5D2">
+<createdBy>ACER</createdBy>
+<createdTime>2025-10-18 05:26:53 UTC</createdTime>
+<ownerDesignName>ECOMSTORE.RELATIONAL</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="ID_CLIENTE" id="27CBC6CD-1426-3341-84DC-1F5BFBF2316C">
+<createdBy>ACER</createdBy>
+<createdTime>2025-10-18 05:26:53 UTC</createdTime>
+<ownerDesignName>ECOMSTORE.RELATIONAL</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="ID_DIRECCION_ENVIO" id="483B6DA4-0CD5-BE06-500F-DFEFD8ABD1B9">
+<createdBy>ACER</createdBy>
+<createdTime>2025-10-18 05:26:53 UTC</createdTime>
+<ownerDesignName>ECOMSTORE.RELATIONAL</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="DISTRITO" id="B41EBAAC-0CB9-F74D-7AEA-C79210F27ADB">
+<createdBy>ACER</createdBy>
+<createdTime>2025-10-18 05:26:53 UTC</createdTime>
+<ownerDesignName>ECOMSTORE.RELATIONAL</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="CIUDAD" id="BCAD9488-C1A6-330C-1469-C4807846DF67">
+<createdBy>ACER</createdBy>
+<createdTime>2025-10-18 05:26:53 UTC</createdTime>
+<ownerDesignName>ECOMSTORE.RELATIONAL</ownerDesignName>
+</ColumnProxy>
+</columnProxies>
+<foreignKeys>
+<ForeignKey class="oracle.dbtools.crest.model.design.storage.oracle.v10g.FKProxyOraclev10g" name="DIRECCION_ENVIO_CLIENTES_FK" id="1EACD89B-C86E-A7AA-8BF9-A2C59DD33661">
+<createdBy>ACER</createdBy>
+<createdTime>2025-10-18 05:26:53 UTC</createdTime>
+<ownerDesignName>ECOMSTORE.RELATIONAL</ownerDesignName>
+</ForeignKey>
+</foreignKeys>
+<primaryKeys>
+<PrimaryKey class="oracle.dbtools.crest.model.design.storage.oracle.v10g.PKProxyOraclev10g" name="DIRECCION_ENVIO_PK" id="3E62CD2D-F399-4EDD-2B48-0E73E0D326A8">
+<createdBy>ACER</createdBy>
+<createdTime>2025-10-18 05:26:53 UTC</createdTime>
+<ownerDesignName>ECOMSTORE.RELATIONAL</ownerDesignName>
+<indexSort>SORTED</indexSort>
+</PrimaryKey>
+</primaryKeys>
+</TableProxyOraclev20c>

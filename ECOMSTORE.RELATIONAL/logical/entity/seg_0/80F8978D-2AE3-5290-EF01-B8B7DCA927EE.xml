@@ -1,0 +1,103 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="80F8978D-2AE3-5290-EF01-B8B7DCA927EE" name="PRODUCTOS">
+<createdBy>ACER</createdBy>
+<createdTime>2025-10-18 05:29:13 UTC</createdTime>
+<generatorID>74872A1B-A0A3-5B8B-8BC8-C66D57999254</generatorID>
+<ownerDesignName>ECOMSTORE.RELATIONAL</ownerDesignName>
+<engineerTo>
+<item key="766B9D97-7CCA-67F9-08CB-7328DF145DBA" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="ID PRODUCTO" id="66FE014A-1B6F-136E-599D-D9648C8B0706">
+<createdBy>ACER</createdBy>
+<createdTime>2025-10-18 05:29:13 UTC</createdTime>
+<generatorID>8374FFE3-1CF5-7E31-2693-84CA937464E8</generatorID>
+<ownerDesignName>ECOMSTORE.RELATIONAL</ownerDesignName>
+<engineerTo>
+<item key="766B9D97-7CCA-67F9-08CB-7328DF145DBA" value="true"/>
+</engineerTo>
+<use>0</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<domain>D0FBAB31-2D48-72AE-9778-56A2E76237D5</domain>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="ID CATEGORIA" id="1CC40A75-704F-E047-4B16-3FFF17E3A319">
+<createdBy>ACER</createdBy>
+<createdTime>2025-10-18 05:29:13 UTC</createdTime>
+<generatorID>175F4DA3-093A-7BF5-AF2D-1AF695AE081D</generatorID>
+<ownerDesignName>ECOMSTORE.RELATIONAL</ownerDesignName>
+<engineerTo>
+<item key="766B9D97-7CCA-67F9-08CB-7328DF145DBA" value="true"/>
+</engineerTo>
+<referedAttribute>4B516D0D-444A-8040-F94C-496F280B6445</referedAttribute>
+<use>0</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<domain>D0FBAB31-2D48-72AE-9778-56A2E76237D5</domain>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="NOMBRE PRODUCTO" id="E1A8A836-8E39-88BA-8AFF-5CBAFA021C15">
+<createdBy>ACER</createdBy>
+<createdTime>2025-10-18 05:29:13 UTC</createdTime>
+<generatorID>43F43BC1-1E08-19BE-EB4F-601AD8E8C27A</generatorID>
+<ownerDesignName>ECOMSTORE.RELATIONAL</ownerDesignName>
+<engineerTo>
+<item key="766B9D97-7CCA-67F9-08CB-7328DF145DBA" value="true"/>
+</engineerTo>
+<use>0</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<domain>C2C27725-47D7-19A8-AAC7-A413EDCD4B49</domain>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="PRECIO" id="81C8957A-EAE3-E4B8-D1D5-E271E131C0E3">
+<createdBy>ACER</createdBy>
+<createdTime>2025-10-18 05:29:13 UTC</createdTime>
+<generatorID>29F64F7B-639B-2561-4E42-9BA28200E1DF</generatorID>
+<ownerDesignName>ECOMSTORE.RELATIONAL</ownerDesignName>
+<engineerTo>
+<item key="766B9D97-7CCA-67F9-08CB-7328DF145DBA" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<use>0</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<domain>F510EFE7-8DEF-4937-1A6D-4DE9531495B0</domain>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="STOCK" id="4FE8A5ED-5189-3D77-0B73-0D76EEFBE867">
+<createdBy>ACER</createdBy>
+<createdTime>2025-10-18 05:29:13 UTC</createdTime>
+<generatorID>FEF739B9-F210-DF14-CE29-A7D36FAD9E5D</generatorID>
+<ownerDesignName>ECOMSTORE.RELATIONAL</ownerDesignName>
+<engineerTo>
+<item key="766B9D97-7CCA-67F9-08CB-7328DF145DBA" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<use>0</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<domain>5B771BF6-BCC0-C315-218E-C849162B836F</domain>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="C42DC571-0231-40F4-E372-99308FF76985" name="PRODUCTOS PK">
+<createdBy>ACER</createdBy>
+<createdTime>2025-10-18 05:29:13 UTC</createdTime>
+<generatorID>1D3BCD89-A9EE-C444-FD04-247C38979561</generatorID>
+<ownerDesignName>ECOMSTORE.RELATIONAL</ownerDesignName>
+<engineerTo>
+<item key="766B9D97-7CCA-67F9-08CB-7328DF145DBA" value="true"/>
+</engineerTo>
+<pk>true</pk>
+<usedAttributes>
+<attributeRef>66FE014A-1B6F-136E-599D-D9648C8B0706</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>

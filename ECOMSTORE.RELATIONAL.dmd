@@ -1,0 +1,13 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<OSDM_Design class="oracle.dbtools.crest.model.design.Design" name="ECOMSTORE.RELATIONAL" id="C3767CD1-46A4-F83C-2C2D-FEEBF92DA6C6" version="3.5">
+<createdBy>ACER</createdBy>
+<createdTime>2025-10-18 05:26:25 UTC</createdTime>
+<ownerDesignName>ECOMSTORE.RELATIONAL</ownerDesignName>
+<capitalNames>false</capitalNames>
+<designId>C3767CD1-46A4-F83C-2C2D-FEEBF92DA6C6</designId>
+<usedDesignStorageDescriptors>
+<designDescr class="oracle.dbtools.crest.model.design.Design$DesignStorageDesc" id="5323C935-0DEF-BA92-107D-F58AD39CA092">
+<designStoragePath>C:\EcomStore(mejorado)</designStoragePath>
+</designDescr>
+</usedDesignStorageDescriptors>
+</OSDM_Design>

@@ -1,0 +1,119 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="BB880AD6-5104-4214-BD24-FE66A1FE2880" name="PAGOS">
+<createdBy>ACER</createdBy>
+<createdTime>2025-10-18 05:29:13 UTC</createdTime>
+<generatorID>249CDE04-409C-35FD-3715-BD309B04A9A6</generatorID>
+<ownerDesignName>ECOMSTORE.RELATIONAL</ownerDesignName>
+<engineerTo>
+<item key="766B9D97-7CCA-67F9-08CB-7328DF145DBA" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="ID PAGO" id="15A0D2D9-431A-6836-B0DE-2E0BC3DC198F">
+<createdBy>ACER</createdBy>
+<createdTime>2025-10-18 05:29:13 UTC</createdTime>
+<generatorID>1BA87425-F861-AF3E-FB3D-7881E1F0483B</generatorID>
+<ownerDesignName>ECOMSTORE.RELATIONAL</ownerDesignName>
+<engineerTo>
+<item key="766B9D97-7CCA-67F9-08CB-7328DF145DBA" value="true"/>
+</engineerTo>
+<use>0</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<domain>D0FBAB31-2D48-72AE-9778-56A2E76237D5</domain>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="ID PEDIDO" id="59120EB1-2C89-F4A7-C6C7-3137FC576E48">
+<createdBy>ACER</createdBy>
+<createdTime>2025-10-18 05:29:13 UTC</createdTime>
+<generatorID>C85FD3E7-9F57-C8DE-20B7-D6FE4B4AD41A</generatorID>
+<ownerDesignName>ECOMSTORE.RELATIONAL</ownerDesignName>
+<engineerTo>
+<item key="766B9D97-7CCA-67F9-08CB-7328DF145DBA" value="true"/>
+</engineerTo>
+<referedAttribute>F99CB805-9AED-CE81-5887-4CB31AA7723B</referedAttribute>
+<use>0</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<domain>D0FBAB31-2D48-72AE-9778-56A2E76237D5</domain>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="ID METODO PAGO" id="991F98AE-386E-720B-28E2-6A4834BCB547">
+<createdBy>ACER</createdBy>
+<createdTime>2025-10-18 05:29:13 UTC</createdTime>
+<generatorID>B72DA0C5-C016-7EA9-4AA9-2E90DE5EEB31</generatorID>
+<ownerDesignName>ECOMSTORE.RELATIONAL</ownerDesignName>
+<engineerTo>
+<item key="766B9D97-7CCA-67F9-08CB-7328DF145DBA" value="true"/>
+</engineerTo>
+<referedAttribute>96F1F8E9-0403-0B9B-309F-2163001D1DAB</referedAttribute>
+<use>0</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<domain>D0FBAB31-2D48-72AE-9778-56A2E76237D5</domain>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="MONTO" id="F1EBC255-3D32-3C63-8E6E-AF4B0CE8A333">
+<createdBy>ACER</createdBy>
+<createdTime>2025-10-18 05:29:13 UTC</createdTime>
+<generatorID>F469C05D-B0C8-F820-C566-DE423C5D41AF</generatorID>
+<ownerDesignName>ECOMSTORE.RELATIONAL</ownerDesignName>
+<engineerTo>
+<item key="766B9D97-7CCA-67F9-08CB-7328DF145DBA" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<use>0</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<domain>F510EFE7-8DEF-4937-1A6D-4DE9531495B0</domain>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="FECHA PAGO" id="62394953-5681-1320-19D0-472671A42657">
+<createdBy>ACER</createdBy>
+<createdTime>2025-10-18 05:29:13 UTC</createdTime>
+<generatorID>22D89E99-E273-83E8-F3F7-7B0956D74012</generatorID>
+<ownerDesignName>ECOMSTORE.RELATIONAL</ownerDesignName>
+<engineerTo>
+<item key="766B9D97-7CCA-67F9-08CB-7328DF145DBA" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<use>0</use>
+<logicalDatatype>LOGDT007</logicalDatatype>
+<domain>7572A92E-92B8-7EA8-EF85-D5F8D2D19808</domain>
+<defaultValue>SYSDATE</defaultValue>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="ESTADO PAGO" id="511A94CB-21B6-396C-70F6-1E76C6118736">
+<createdBy>ACER</createdBy>
+<createdTime>2025-10-18 05:29:13 UTC</createdTime>
+<generatorID>3157F8E6-EA8C-4798-6253-BBEE33D64924</generatorID>
+<ownerDesignName>ECOMSTORE.RELATIONAL</ownerDesignName>
+<engineerTo>
+<item key="766B9D97-7CCA-67F9-08CB-7328DF145DBA" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<use>0</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<domain>921E084F-BD2D-473B-CB07-830103807632</domain>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="12A4FCD1-7F1B-3C19-855B-4F137CC609CD" name="PAGOS PK">
+<createdBy>ACER</createdBy>
+<createdTime>2025-10-18 05:29:13 UTC</createdTime>
+<generatorID>3BF6FED7-60F3-EF50-7554-9A2216BAF3FE</generatorID>
+<ownerDesignName>ECOMSTORE.RELATIONAL</ownerDesignName>
+<engineerTo>
+<item key="766B9D97-7CCA-67F9-08CB-7328DF145DBA" value="true"/>
+</engineerTo>
+<pk>true</pk>
+<usedAttributes>
+<attributeRef>15A0D2D9-431A-6836-B0DE-2E0BC3DC198F</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>

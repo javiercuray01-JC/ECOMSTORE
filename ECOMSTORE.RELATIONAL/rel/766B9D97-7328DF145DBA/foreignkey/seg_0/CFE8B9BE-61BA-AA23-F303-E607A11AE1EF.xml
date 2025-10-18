@@ -1,0 +1,18 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<FKIndexAssociation class="oracle.dbtools.crest.model.design.relational.FKIndexAssociation" directorySegmentName="seg_0" id="CFE8B9BE-61BA-AA23-F303-E607A11AE1EF" containerWithKeyObject="281E43AC-160F-D02F-E05A-960954770CBC" localFKIndex="C6FFC6B8-7BC6-28BD-4D17-997E74D0315C" name="DETALLE_PEDIDO_PEDIDOS_FK">
+<sourceDDLFile>EcomStore(mejorado).sql</sourceDDLFile>
+<createdBy>ACER</createdBy>
+<createdTime>2025-10-18 05:26:53 UTC</createdTime>
+<ownerDesignName>ECOMSTORE.RELATIONAL</ownerDesignName>
+<importedID>47A7F47A-24E5-98B1-D6FB-03CF06CEBB6E</importedID>
+<referredTableLongName>PEDIDOS</referredTableLongName>
+<deleteRule>NO ACTION</deleteRule>
+<referredTableID>920B3704-5B7A-A868-0351-0D4854567042</referredTableID>
+<keyObject>E30FB23F-4390-1568-6D97-C0D65FCF9F3F</keyObject>
+<referredKeyID>E30FB23F-4390-1568-6D97-C0D65FCF9F3F</referredKeyID>
+<mandatory>true</mandatory>
+<refColNames>ID_PEDIDO</refColNames>
+<transferable>true</transferable>
+<rely>false</rely>
+<columnDependencyConstraintGenerateInDDL>true</columnDependencyConstraintGenerateInDDL>
+</FKIndexAssociation>

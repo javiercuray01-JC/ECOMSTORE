@@ -1,0 +1,99 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="85FB60D6-45A9-3C6A-A6BD-5424ABB2C31A" name="USUARIO">
+<createdBy>ACER</createdBy>
+<createdTime>2025-10-18 05:29:14 UTC</createdTime>
+<generatorID>587B0494-7945-B2BE-C32B-2B63BA82749E</generatorID>
+<ownerDesignName>ECOMSTORE.RELATIONAL</ownerDesignName>
+<engineerTo>
+<item key="766B9D97-7CCA-67F9-08CB-7328DF145DBA" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="ID USUARIO" id="C72B2A27-350F-999A-E7EF-B36DE53224C9">
+<createdBy>ACER</createdBy>
+<createdTime>2025-10-18 05:29:14 UTC</createdTime>
+<generatorID>48EF87EE-173E-FDD9-2DBE-A7C02990DD2D</generatorID>
+<ownerDesignName>ECOMSTORE.RELATIONAL</ownerDesignName>
+<engineerTo>
+<item key="766B9D97-7CCA-67F9-08CB-7328DF145DBA" value="true"/>
+</engineerTo>
+<use>0</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<domain>D0FBAB31-2D48-72AE-9778-56A2E76237D5</domain>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="NOMBRE USUARIO" id="47399C5A-0CCE-9BE4-976B-8333A4FB0111">
+<createdBy>ACER</createdBy>
+<createdTime>2025-10-18 05:29:14 UTC</createdTime>
+<generatorID>EAA32743-067F-275A-B136-09CCE10431C3</generatorID>
+<ownerDesignName>ECOMSTORE.RELATIONAL</ownerDesignName>
+<engineerTo>
+<item key="766B9D97-7CCA-67F9-08CB-7328DF145DBA" value="true"/>
+</engineerTo>
+<use>0</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<domain>C2C27725-47D7-19A8-AAC7-A413EDCD4B49</domain>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="EMAIL" id="1B673301-166F-A2E2-B0CA-97D870120758">
+<createdBy>ACER</createdBy>
+<createdTime>2025-10-18 05:29:14 UTC</createdTime>
+<generatorID>8416AB8E-B6A2-B713-143B-22B5FF96FC7D</generatorID>
+<ownerDesignName>ECOMSTORE.RELATIONAL</ownerDesignName>
+<engineerTo>
+<item key="766B9D97-7CCA-67F9-08CB-7328DF145DBA" value="true"/>
+</engineerTo>
+<use>0</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<domain>C2C27725-47D7-19A8-AAC7-A413EDCD4B49</domain>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="CONTRASENA" id="B87D1DDF-FE22-1D4F-B3F8-1590EE88C137">
+<createdBy>ACER</createdBy>
+<createdTime>2025-10-18 05:29:14 UTC</createdTime>
+<generatorID>40401FC9-FEF8-AEBC-4FDB-C68ADB5F64A3</generatorID>
+<ownerDesignName>ECOMSTORE.RELATIONAL</ownerDesignName>
+<engineerTo>
+<item key="766B9D97-7CCA-67F9-08CB-7328DF145DBA" value="true"/>
+</engineerTo>
+<use>0</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<domain>C2C27725-47D7-19A8-AAC7-A413EDCD4B49</domain>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="2E2DC880-268E-B0CD-1F4A-16C2DAB04D33" name="USUARIO PK">
+<createdBy>ACER</createdBy>
+<createdTime>2025-10-18 05:29:14 UTC</createdTime>
+<generatorID>3A49848F-B72B-5411-C801-0C0722696775</generatorID>
+<ownerDesignName>ECOMSTORE.RELATIONAL</ownerDesignName>
+<engineerTo>
+<item key="766B9D97-7CCA-67F9-08CB-7328DF145DBA" value="true"/>
+</engineerTo>
+<pk>true</pk>
+<usedAttributes>
+<attributeRef>C72B2A27-350F-999A-E7EF-B36DE53224C9</attributeRef>
+</usedAttributes>
+</identifier>
+<identifier id="B32679E4-DA20-7F8E-8E07-94C78478DA88" name="INDEX 1">
+<createdBy>ACER</createdBy>
+<createdTime>2025-10-18 05:29:14 UTC</createdTime>
+<generatorID>0C5F2A15-F88B-6495-223E-934E43B36C6B</generatorID>
+<ownerDesignName>ECOMSTORE.RELATIONAL</ownerDesignName>
+<engineerTo>
+<item key="766B9D97-7CCA-67F9-08CB-7328DF145DBA" value="true"/>
+</engineerTo>
+<usedAttributes>
+<attributeRef>1B673301-166F-A2E2-B0CA-97D870120758</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>

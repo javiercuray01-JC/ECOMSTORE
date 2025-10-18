@@ -1,0 +1,118 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="D2268D45-4B56-AA63-AA91-C287DFFA2524" name="DETALLE PEDIDO">
+<createdBy>ACER</createdBy>
+<createdTime>2025-10-18 05:29:13 UTC</createdTime>
+<generatorID>281E43AC-160F-D02F-E05A-960954770CBC</generatorID>
+<ownerDesignName>ECOMSTORE.RELATIONAL</ownerDesignName>
+<engineerTo>
+<item key="766B9D97-7CCA-67F9-08CB-7328DF145DBA" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="ID DETALLE" id="B05DBB31-F6DF-E7A9-D92E-B98A31627791">
+<createdBy>ACER</createdBy>
+<createdTime>2025-10-18 05:29:13 UTC</createdTime>
+<generatorID>BE337A15-9376-DB6B-DE1E-CEA20D496147</generatorID>
+<ownerDesignName>ECOMSTORE.RELATIONAL</ownerDesignName>
+<engineerTo>
+<item key="766B9D97-7CCA-67F9-08CB-7328DF145DBA" value="true"/>
+</engineerTo>
+<use>0</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<domain>D0FBAB31-2D48-72AE-9778-56A2E76237D5</domain>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="ID PEDIDO" id="DE906080-3B55-DCD2-571B-1C3CDE8BE42C">
+<createdBy>ACER</createdBy>
+<createdTime>2025-10-18 05:29:13 UTC</createdTime>
+<generatorID>897EF2F1-379B-E12E-C8C9-55DA6E04678C</generatorID>
+<ownerDesignName>ECOMSTORE.RELATIONAL</ownerDesignName>
+<engineerTo>
+<item key="766B9D97-7CCA-67F9-08CB-7328DF145DBA" value="true"/>
+</engineerTo>
+<referedAttribute>F99CB805-9AED-CE81-5887-4CB31AA7723B</referedAttribute>
+<use>0</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<domain>D0FBAB31-2D48-72AE-9778-56A2E76237D5</domain>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="ID PRODUCTO" id="68DCF8A0-155B-F822-3647-6A5FDF1A992E">
+<createdBy>ACER</createdBy>
+<createdTime>2025-10-18 05:29:13 UTC</createdTime>
+<generatorID>6D12D309-FA99-EC50-DBB9-5FFB9E5859BC</generatorID>
+<ownerDesignName>ECOMSTORE.RELATIONAL</ownerDesignName>
+<engineerTo>
+<item key="766B9D97-7CCA-67F9-08CB-7328DF145DBA" value="true"/>
+</engineerTo>
+<referedAttribute>66FE014A-1B6F-136E-599D-D9648C8B0706</referedAttribute>
+<use>0</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<domain>D0FBAB31-2D48-72AE-9778-56A2E76237D5</domain>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="CANTIDAD" id="2F465371-B2AF-C11A-9DF5-2DA785EB76B2">
+<createdBy>ACER</createdBy>
+<createdTime>2025-10-18 05:29:13 UTC</createdTime>
+<generatorID>9AEAE5AE-7AAB-6A81-F853-FFE9833E118E</generatorID>
+<ownerDesignName>ECOMSTORE.RELATIONAL</ownerDesignName>
+<engineerTo>
+<item key="766B9D97-7CCA-67F9-08CB-7328DF145DBA" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<use>0</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<domain>5B771BF6-BCC0-C315-218E-C849162B836F</domain>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="PRECIO UNITARIO" id="B0C39EA6-9B63-AA4E-F2E9-9A3A1DC18FB5">
+<createdBy>ACER</createdBy>
+<createdTime>2025-10-18 05:29:13 UTC</createdTime>
+<generatorID>75FDAD66-467D-DF79-C573-84DCA14F4B55</generatorID>
+<ownerDesignName>ECOMSTORE.RELATIONAL</ownerDesignName>
+<engineerTo>
+<item key="766B9D97-7CCA-67F9-08CB-7328DF145DBA" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<use>0</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<domain>F510EFE7-8DEF-4937-1A6D-4DE9531495B0</domain>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="SUB TOTAL" id="28063DFC-BB9F-DEAA-A0A7-C80FF14E82F2">
+<createdBy>ACER</createdBy>
+<createdTime>2025-10-18 05:29:13 UTC</createdTime>
+<generatorID>A6444BB7-CBEC-419B-816F-126FE96710AD</generatorID>
+<ownerDesignName>ECOMSTORE.RELATIONAL</ownerDesignName>
+<engineerTo>
+<item key="766B9D97-7CCA-67F9-08CB-7328DF145DBA" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<use>0</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<domain>F510EFE7-8DEF-4937-1A6D-4DE9531495B0</domain>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="87E91993-D1BA-7475-8E7D-56EF92D16B81" name="DETALLE PEDIDO PK">
+<createdBy>ACER</createdBy>
+<createdTime>2025-10-18 05:29:13 UTC</createdTime>
+<generatorID>B1906E9D-6DEB-8989-3336-0BC77010DAF5</generatorID>
+<ownerDesignName>ECOMSTORE.RELATIONAL</ownerDesignName>
+<engineerTo>
+<item key="766B9D97-7CCA-67F9-08CB-7328DF145DBA" value="true"/>
+</engineerTo>
+<pk>true</pk>
+<usedAttributes>
+<attributeRef>B05DBB31-F6DF-E7A9-D92E-B98A31627791</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>

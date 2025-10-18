@@ -1,0 +1,18 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<FKIndexAssociation class="oracle.dbtools.crest.model.design.relational.FKIndexAssociation" directorySegmentName="seg_0" id="31B7D92D-3AC0-ABD7-5ED1-B9E3580CFE11" containerWithKeyObject="800E8929-3D07-B08A-6047-A2D2549AC0D8" localFKIndex="06C228F3-2A8D-5B9B-58B1-6B822915057F" name="USUARIO_ROL_ROL_FK">
+<sourceDDLFile>EcomStore(mejorado).sql</sourceDDLFile>
+<createdBy>ACER</createdBy>
+<createdTime>2025-10-18 05:26:53 UTC</createdTime>
+<ownerDesignName>ECOMSTORE.RELATIONAL</ownerDesignName>
+<importedID>1EB2D725-7B70-3A07-EA2D-2AD5A62E340F</importedID>
+<referredTableLongName>ROL</referredTableLongName>
+<deleteRule>NO ACTION</deleteRule>
+<referredTableID>591DFC77-3EA1-00F3-BBD8-E87F4C689AFD</referredTableID>
+<keyObject>9CD912CE-1B72-18F6-216B-B71A1261193A</keyObject>
+<referredKeyID>9CD912CE-1B72-18F6-216B-B71A1261193A</referredKeyID>
+<mandatory>true</mandatory>
+<refColNames>ID_ROL</refColNames>
+<transferable>true</transferable>
+<rely>false</rely>
+<columnDependencyConstraintGenerateInDDL>true</columnDependencyConstraintGenerateInDDL>
+</FKIndexAssociation>

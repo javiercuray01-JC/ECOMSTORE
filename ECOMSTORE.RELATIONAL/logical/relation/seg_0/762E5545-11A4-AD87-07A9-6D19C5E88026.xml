@@ -1,0 +1,20 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Relation class="oracle.dbtools.crest.model.design.logical.Relation" name="CLIENTES_USUARIO_FK" directorySegmentName="seg_0" id="762E5545-11A4-AD87-07A9-6D19C5E88026">
+<createdBy>ACER</createdBy>
+<createdTime>2025-10-18 05:29:14 UTC</createdTime>
+<generatorID>1A8EF585-87F3-DB7E-94CA-1E1AE5E55E2A</generatorID>
+<ownerDesignName>ECOMSTORE.RELATIONAL</ownerDesignName>
+<engineerTo>
+<item key="766B9D97-7CCA-67F9-08CB-7328DF145DBA" value="true"/>
+</engineerTo>
+<sourcePk>2E2DC880-268E-B0CD-1F4A-16C2DAB04D33</sourcePk>
+<identifying>false</identifying>
+<optionalSource>false</optionalSource>
+<optionalTarget>false</optionalTarget>
+<sourceCardinality>1</sourceCardinality>
+<sourceEntity>85FB60D6-45A9-3C6A-A6BD-5424ABB2C31A</sourceEntity>
+<targetCardinalityString>*</targetCardinalityString>
+<targetEntity>87168A8E-EC95-0F2E-EDEF-E217FFBF88AF</targetEntity>
+<transferable>true</transferable>
+<deleteRule>CASCADE</deleteRule>
+</Relation>

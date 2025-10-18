@@ -1,0 +1,20 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Relation class="oracle.dbtools.crest.model.design.logical.Relation" name="INVENTARIO_PRODUCTOS_FK" directorySegmentName="seg_0" id="AF77CCC3-C44E-7DC8-7652-4D8B3EB0EBE2">
+<createdBy>ACER</createdBy>
+<createdTime>2025-10-18 05:29:14 UTC</createdTime>
+<generatorID>BC053D2A-CC34-46AB-B199-25D7CF4F1ECB</generatorID>
+<ownerDesignName>ECOMSTORE.RELATIONAL</ownerDesignName>
+<engineerTo>
+<item key="766B9D97-7CCA-67F9-08CB-7328DF145DBA" value="true"/>
+</engineerTo>
+<sourcePk>C42DC571-0231-40F4-E372-99308FF76985</sourcePk>
+<identifying>false</identifying>
+<optionalSource>true</optionalSource>
+<optionalTarget>false</optionalTarget>
+<sourceCardinality>1</sourceCardinality>
+<sourceEntity>80F8978D-2AE3-5290-EF01-B8B7DCA927EE</sourceEntity>
+<targetCardinalityString>*</targetCardinalityString>
+<targetEntity>8D117727-7491-646A-8F23-671261F4434F</targetEntity>
+<transferable>true</transferable>
+<deleteRule>NO ACTION</deleteRule>
+</Relation>

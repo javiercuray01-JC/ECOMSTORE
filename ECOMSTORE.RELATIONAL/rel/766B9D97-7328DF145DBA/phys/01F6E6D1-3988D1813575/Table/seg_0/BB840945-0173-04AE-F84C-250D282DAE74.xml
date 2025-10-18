@@ -1,0 +1,58 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<TableProxyOraclev20c class="oracle.dbtools.crest.model.design.storage.oracle.v20c.TableProxyOraclev20c" name="CLIENTES" directorySegmentName="seg_0" id="BB840945-0173-04AE-F84C-250D282DAE74">
+<createdBy>ACER</createdBy>
+<createdTime>2025-10-18 05:26:52 UTC</createdTime>
+<ownerDesignName>ECOMSTORE.RELATIONAL</ownerDesignName>
+<logging>YES</logging>
+<partitionedRowMovement>DISABLE</partitionedRowMovement>
+<temporaryChanged>false</temporaryChanged>
+<accessDriverType>oracle_loader</accessDriverType>
+<rejectLimit></rejectLimit>
+<columnProxies itemClass="oracle.dbtools.crest.model.design.storage.oracle.v12c.ColumnProxyOraclev12c">
+<ColumnProxy name="NOMBRE_CLIENTE" id="1E9310DF-361D-070D-4023-E9286CAD1DFA">
+<createdBy>ACER</createdBy>
+<createdTime>2025-10-18 05:26:53 UTC</createdTime>
+<ownerDesignName>ECOMSTORE.RELATIONAL</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="EMAIL" id="396EE683-5504-D991-C50C-086FCFE12BF9">
+<createdBy>ACER</createdBy>
+<createdTime>2025-10-18 05:26:53 UTC</createdTime>
+<ownerDesignName>ECOMSTORE.RELATIONAL</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="USUARIO_ID_USUARIO" id="6105EA16-4298-C1A6-C77F-C2EE045925B3">
+<createdBy>ACER</createdBy>
+<createdTime>2025-10-18 05:28:59 UTC</createdTime>
+<ownerDesignName>ECOMSTORE.RELATIONAL</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="TELEFONO" id="66A14820-D576-CA1F-7CB7-78D78D298E65">
+<createdBy>ACER</createdBy>
+<createdTime>2025-10-18 05:26:53 UTC</createdTime>
+<ownerDesignName>ECOMSTORE.RELATIONAL</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="ID_CLIENTE" id="725A28C4-0166-0EA9-D012-6F6254A6B9A9">
+<createdBy>ACER</createdBy>
+<createdTime>2025-10-18 05:26:53 UTC</createdTime>
+<ownerDesignName>ECOMSTORE.RELATIONAL</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="DIRECCION" id="9B9B863C-3233-88F3-733A-EFE70D018A82">
+<createdBy>ACER</createdBy>
+<createdTime>2025-10-18 05:26:53 UTC</createdTime>
+<ownerDesignName>ECOMSTORE.RELATIONAL</ownerDesignName>
+</ColumnProxy>
+</columnProxies>
+<foreignKeys>
+<ForeignKey class="oracle.dbtools.crest.model.design.storage.oracle.v10g.FKProxyOraclev10g" name="CLIENTES_USUARIO_FK" id="37BB1821-A98C-91DB-CBC3-FDDC42A298BF">
+<createdBy>ACER</createdBy>
+<createdTime>2025-10-18 05:28:59 UTC</createdTime>
+<ownerDesignName>ECOMSTORE.RELATIONAL</ownerDesignName>
+</ForeignKey>
+</foreignKeys>
+<primaryKeys>
+<PrimaryKey class="oracle.dbtools.crest.model.design.storage.oracle.v10g.PKProxyOraclev10g" name="CLIENTES_PK" id="18CDBC3E-7A9F-E78A-9CB4-750163751D42">
+<createdBy>ACER</createdBy>
+<createdTime>2025-10-18 05:26:53 UTC</createdTime>
+<ownerDesignName>ECOMSTORE.RELATIONAL</ownerDesignName>
+<indexSort>SORTED</indexSort>
+</PrimaryKey>
+</primaryKeys>
+</TableProxyOraclev20c>

@@ -1,0 +1,7 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<LogicalDesign class="oracle.dbtools.crest.model.design.logical.LogicalDesign" name="Logical" id="5FA19EDF-3144-EE63-C764-9B60CDB99E2B" mainViewID="4D2A23E3-FA28-E0ED-DF5B-6291E6F24502">
+<createdBy>ACER</createdBy>
+<createdTime>2025-10-18 05:26:25 UTC</createdTime>
+<ownerDesignName>ECOMSTORE.RELATIONAL</ownerDesignName>
+<shouldBeOpen>false</shouldBeOpen>
+</LogicalDesign>

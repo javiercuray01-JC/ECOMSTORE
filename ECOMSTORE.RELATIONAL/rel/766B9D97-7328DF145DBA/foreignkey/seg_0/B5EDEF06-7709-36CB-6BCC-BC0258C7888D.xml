@@ -1,0 +1,18 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<FKIndexAssociation class="oracle.dbtools.crest.model.design.relational.FKIndexAssociation" directorySegmentName="seg_0" id="B5EDEF06-7709-36CB-6BCC-BC0258C7888D" containerWithKeyObject="249CDE04-409C-35FD-3715-BD309B04A9A6" localFKIndex="88A915CF-4B43-AF96-7ADF-E13A9E6A5746" name="PAGOS_METODO_PAGO_FK">
+<sourceDDLFile>EcomStore(mejorado).sql</sourceDDLFile>
+<createdBy>ACER</createdBy>
+<createdTime>2025-10-18 05:26:53 UTC</createdTime>
+<ownerDesignName>ECOMSTORE.RELATIONAL</ownerDesignName>
+<importedID>5934A8D4-6BE4-FBF6-52F3-5078BA2990DA</importedID>
+<referredTableLongName>METODO_PAGO</referredTableLongName>
+<deleteRule>NO ACTION</deleteRule>
+<referredTableID>20DA1EF8-FEA7-02C1-515F-DA3A1F72E78C</referredTableID>
+<keyObject>C97D2580-1481-D06F-F62D-09A28A8BAF29</keyObject>
+<referredKeyID>C97D2580-1481-D06F-F62D-09A28A8BAF29</referredKeyID>
+<mandatory>true</mandatory>
+<refColNames>ID_METODO_PAGO</refColNames>
+<transferable>true</transferable>
+<rely>false</rely>
+<columnDependencyConstraintGenerateInDDL>true</columnDependencyConstraintGenerateInDDL>
+</FKIndexAssociation>

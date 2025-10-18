@@ -1,0 +1,18 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<FKIndexAssociation class="oracle.dbtools.crest.model.design.relational.FKIndexAssociation" directorySegmentName="seg_0" id="1F61D3C6-57D6-7959-0C80-B022E76B9776" containerWithKeyObject="E3ED9F8A-7F04-B70C-C216-484E758C11CC" localFKIndex="2317312F-DDC6-A425-0840-BE4A24AA5DDE" name="VENTAS_ENVIOS_FK">
+<sourceDDLFile>EcomStore(mejorado).sql</sourceDDLFile>
+<createdBy>ACER</createdBy>
+<createdTime>2025-10-18 05:26:53 UTC</createdTime>
+<ownerDesignName>ECOMSTORE.RELATIONAL</ownerDesignName>
+<importedID>0E25B3F5-E310-3DC1-35A6-44B02DFE239D</importedID>
+<referredTableLongName>ENVIOS</referredTableLongName>
+<deleteRule>NO ACTION</deleteRule>
+<referredTableID>C6F74D26-E3C2-DEAD-2B90-55C5409F3A17</referredTableID>
+<keyObject>3A9F8D7C-C6D3-091C-9CEA-545E519129AF</keyObject>
+<referredKeyID>3A9F8D7C-C6D3-091C-9CEA-545E519129AF</referredKeyID>
+<mandatory>true</mandatory>
+<refColNames>ID_ENVIO</refColNames>
+<transferable>true</transferable>
+<rely>false</rely>
+<columnDependencyConstraintGenerateInDDL>true</columnDependencyConstraintGenerateInDDL>
+</FKIndexAssociation>

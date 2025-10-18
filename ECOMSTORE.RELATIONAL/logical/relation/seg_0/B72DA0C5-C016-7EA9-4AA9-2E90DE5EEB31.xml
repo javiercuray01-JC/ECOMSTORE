@@ -1,0 +1,20 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Relation class="oracle.dbtools.crest.model.design.logical.Relation" name="PAGOS_METODO_PAGO_FK" directorySegmentName="seg_0" id="B72DA0C5-C016-7EA9-4AA9-2E90DE5EEB31">
+<createdBy>ACER</createdBy>
+<createdTime>2025-10-18 05:29:14 UTC</createdTime>
+<generatorID>B5EDEF06-7709-36CB-6BCC-BC0258C7888D</generatorID>
+<ownerDesignName>ECOMSTORE.RELATIONAL</ownerDesignName>
+<engineerTo>
+<item key="766B9D97-7CCA-67F9-08CB-7328DF145DBA" value="true"/>
+</engineerTo>
+<sourcePk>D21B9994-79BB-A262-B684-8F3C1D944B3C</sourcePk>
+<identifying>false</identifying>
+<optionalSource>true</optionalSource>
+<optionalTarget>false</optionalTarget>
+<sourceCardinality>1</sourceCardinality>
+<sourceEntity>A9AA5961-473C-76D6-058B-9AF6DB177003</sourceEntity>
+<targetCardinalityString>*</targetCardinalityString>
+<targetEntity>BB880AD6-5104-4214-BD24-FE66A1FE2880</targetEntity>
+<transferable>true</transferable>
+<deleteRule>NO ACTION</deleteRule>
+</Relation>

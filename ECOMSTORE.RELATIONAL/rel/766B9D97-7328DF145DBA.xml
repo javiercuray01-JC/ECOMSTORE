@@ -1,0 +1,15 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<relationalModel class="oracle.dbtools.crest.model.design.relational.RelationalDesign" name="Relational_1" id="766B9D97-7CCA-67F9-08CB-7328DF145DBA" mainViewID="911F515E-1496-94C4-DB4A-82AE078D6F36">
+<createdBy>ACER</createdBy>
+<createdTime>2025-10-18 05:26:25 UTC</createdTime>
+<ownerDesignName>ECOMSTORE.RELATIONAL</ownerDesignName>
+<shouldBeOpen>false</shouldBeOpen>
+<selectedRDBMSSite>01F6E6D1-21D0-CFBD-ABDD-3988D1813575</selectedRDBMSSite>
+<importDDLFileStamps>
+<importDDLFileStamp class="oracle.dbtools.crest.imports.DDLFileStamp">
+<fileName>EcomStore(mejorado).sql</fileName>
+<pathName>C:\Users\ACER\Desktop\ECOMSTORE</pathName>
+<dbType>17</dbType>
+</importDDLFileStamp>
+</importDDLFileStamps>
+</relationalModel>

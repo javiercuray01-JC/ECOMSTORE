@@ -1,0 +1,18 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<FKIndexAssociation class="oracle.dbtools.crest.model.design.relational.FKIndexAssociation" directorySegmentName="seg_0" id="65D45723-82E2-E7BD-9BEE-538FEF28146D" containerWithKeyObject="E3ED9F8A-7F04-B70C-C216-484E758C11CC" localFKIndex="72A70F39-E1A5-9453-E110-ED9C05D70A79" name="VENTAS_FACTURACION_FK">
+<sourceDDLFile>EcomStore(mejorado).sql</sourceDDLFile>
+<createdBy>ACER</createdBy>
+<createdTime>2025-10-18 05:26:53 UTC</createdTime>
+<ownerDesignName>ECOMSTORE.RELATIONAL</ownerDesignName>
+<importedID>46EFA730-D19C-9D1C-EF3B-1EF4293A1B69</importedID>
+<referredTableLongName>FACTURACION</referredTableLongName>
+<deleteRule>NO ACTION</deleteRule>
+<referredTableID>D75E9AC4-904A-787A-D3EE-B211B6FAECF9</referredTableID>
+<keyObject>088ED126-7001-AE76-5CCA-306C7AEDE5FD</keyObject>
+<referredKeyID>088ED126-7001-AE76-5CCA-306C7AEDE5FD</referredKeyID>
+<mandatory>true</mandatory>
+<refColNames>ID_FACTURACION</refColNames>
+<transferable>true</transferable>
+<rely>false</rely>
+<columnDependencyConstraintGenerateInDDL>true</columnDependencyConstraintGenerateInDDL>
+</FKIndexAssociation>

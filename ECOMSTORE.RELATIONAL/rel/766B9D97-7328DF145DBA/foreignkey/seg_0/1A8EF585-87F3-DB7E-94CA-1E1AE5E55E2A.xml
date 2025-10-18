@@ -1,0 +1,16 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<FKIndexAssociation class="oracle.dbtools.crest.model.design.relational.FKIndexAssociation" directorySegmentName="seg_0" id="1A8EF585-87F3-DB7E-94CA-1E1AE5E55E2A" containerWithKeyObject="BB840945-0173-04AE-F84C-250D282DAE74" localFKIndex="37BB1821-A98C-91DB-CBC3-FDDC42A298BF" name="CLIENTES_USUARIO_FK">
+<createdBy>ACER</createdBy>
+<createdTime>2025-10-18 05:28:59 UTC</createdTime>
+<ownerDesignName>ECOMSTORE.RELATIONAL</ownerDesignName>
+<referredTableLongName>USUARIO</referredTableLongName>
+<deleteRule>CASCADE</deleteRule>
+<referredTableID>587B0494-7945-B2BE-C32B-2B63BA82749E</referredTableID>
+<keyObject>3A49848F-B72B-5411-C801-0C0722696775</keyObject>
+<referredKeyID>3A49848F-B72B-5411-C801-0C0722696775</referredKeyID>
+<mandatory>true</mandatory>
+<refColNames>ID_USUARIO</refColNames>
+<transferable>true</transferable>
+<rely>false</rely>
+<columnDependencyConstraintGenerateInDDL>true</columnDependencyConstraintGenerateInDDL>
+</FKIndexAssociation>
